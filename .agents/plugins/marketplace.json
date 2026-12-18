@@ -1,0 +1,20 @@
+{
+  "name": "codex-plugins",
+  "interface": {
+    "displayName": "拉鸡的 Codex 插件"
+  },
+  "plugins": [
+    {
+      "name": "opencode-free",
+      "source": {
+        "source": "local",
+        "path": "./plugins/opencode-free"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "opencode-free",
+  "version": "1.0.0",
+  "description": "用本地 OpenCode CLI 的免费模型额度干活，并查看额度与本地消耗。Page 或点击即可调用，不消耗 Codex 额度。",
+  "author": {
+    "name": "拉鸡"
+  },
+  "keywords": [
+    "opencode",
+    "free",
+    "quota",
+    "delegate",
+    "subagent"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "OpenCode 免费额度",
+    "shortDescription": "用 OpenCode 免费模型干活、查额度",
+    "longDescription": "把分析、总结、审阅、样板代码这类活交给本机 OpenCode CLI 的免费模型跑，省 Codex 额度；同时能报出 OpenCode 的登录状态、免费模型清单和本地 token 消耗。真正的剩余额度在 OpenCode 客户端里点“查看用量”看。",
+    "developerName": "拉鸡",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Execute",
+      "Read"
+    ],
+    "brandColor": "#0F766E",
+    "logo": "./assets/logo.svg",
+    "logoDark": "./assets/logo.svg",
+    "composerIcon": "./assets/logo.svg",
+    "defaultPrompt": [
+      "看看 OpenCode 免费额度还剩多少，顺便跑一条测试确认能用"
+    ],
+    "screenshots": []
+  }
+}
